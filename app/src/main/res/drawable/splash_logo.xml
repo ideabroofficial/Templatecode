@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+    <!-- Outer Glow / Background Circle -->
+    <path
+        android:pathData="M64,6 C31.97,6 6,31.97 6,64 C6,96.03 31.97,122 64,122 C96.03,122 122,96.03 122,64 C122,31.97 96.03,6 64,6 Z"
+        android:fillColor="#1A1728" />
+    <path
+        android:pathData="M64,14 C36.39,14 14,36.39 14,64 C14,91.61 36.39,114 64,114 C91.61,114 114,91.61 114,64 C114,36.39 91.61,14 64,14 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#2E2A44"
+        android:fillColor="#0D0B18" />
+
+    <!-- Sleek Globe / Web Connectivity Icon with Gradient -->
+    <path
+        android:pathData="M64,28 C44.12,28 28,44.12 28,64 C28,83.88 44.12,100 64,100 C83.88,100 100,83.88 100,64 C100,44.12 83.88,28 64,28 Z"
+        android:strokeWidth="4"
+        android:strokeColor="#FFBA92"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M28,64 L100,64"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFBA92" />
+    <path
+        android:pathData="M64,28 C74,40 79,52 79,64 C79,76 74,88 64,100 C54,88 49,76 49,64 C49,52 54,40 64,28 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFBA92"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M37,45 C47,50 81,50 91,45"
+        android:strokeWidth="2.5"
+        android:strokeColor="#F1C387" />
+    <path
+        android:pathData="M37,83 C47,78 81,78 91,83"
+        android:strokeWidth="2.5"
+        android:strokeColor="#F1C387" />
+</vector>
